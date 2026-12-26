@@ -1,0 +1,9 @@
+__pycache__/
+.vscode/
+*.eL
+*.eLs
+*.xlsx
+*.exe
+*.dll
+*.so
+build/
